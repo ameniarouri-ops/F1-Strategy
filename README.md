@@ -1,5 +1,7 @@
 # Race Strategy Lab 🏎️
 
+[![tests](https://github.com/ameniarouri-ops/F1-Strategy/actions/workflows/tests.yml/badge.svg)](https://github.com/ameniarouri-ops/F1-Strategy/actions/workflows/tests.yml)
+
 An educational Python/Streamlit simulator that enumerates feasible one- and two-stop strategies using an illustrative tyre-wear model. It ranks plans, exposes assumptions and plots a synthetic lap-time trace.
 
 ## Run locally
